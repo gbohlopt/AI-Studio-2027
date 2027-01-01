@@ -1,0 +1,6 @@
+{
+  "name": "FretPulse — Guitar Chord Trainer",
+  "description": "An offline-first Progressive Web App for learning beginner open guitar chords, practicing One-Minute Changes with a Web Audio metronome, and tracking progress across devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
